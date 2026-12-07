@@ -22,7 +22,7 @@ The Mini Inventory GUI demonstrates how Python can be used to organize and displ
 
 1. Download the Python file.
 2. Open it in PyCharm or another Python environment that supports Tkinter.
-3. Run `Miles_Sherwood_Mini_Inventory_GUI.py`.
+3. Run `Miles_Sherwood_Mini_Inventory_GUI (1).py`.
 
 ## What I Learned
 
